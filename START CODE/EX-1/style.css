@@ -1,0 +1,27 @@
+body {
+    background: grey;
+    font-family: sans-serif;
+}
+.outer-box{
+    background-color: aliceblue;
+    padding: 20px;
+    margin-right: 100px;
+    margin-left: 100px;
+    margin-top: 30px;
+    border-radius:10px ;
+}
+button{
+    border-radius: 30px;
+    padding: 10px 15px;
+    border: gray;
+    color: aliceblue;
+}
+.button1{
+    background-color:rgb(31, 132, 133);
+}
+.button2{
+    background-color: rgb(193, 137, 32);
+}
+.button3{
+    background-color: rgb(161, 36, 161);
+}

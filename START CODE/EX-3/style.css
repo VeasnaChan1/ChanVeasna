@@ -1,0 +1,17 @@
+/* TODO */
+button{
+    border:5px, solid, rgb(243, 118, 203) ;
+    border-radius: 12px;
+    color: rgb(251, 251, 251);
+    background-color: pink;
+    padding: 8px 12px;
+    font-family: sans-serif;
+}
+button:hover{
+    border:5px, solid, rgb(125, 42, 99) ;
+    border-radius: 12px;
+    color: rgb(251, 251, 251);
+    background-color: rgb(207, 102, 172);
+    padding: 8px 12px;
+    font-family: sans-serif;
+}
